@@ -1,0 +1,6 @@
+spring:
+  data:
+    redis:
+      host: 112.213.123.109
+      port: 6379
+      password: 8Wn6bFhv54DyWVx4y74c

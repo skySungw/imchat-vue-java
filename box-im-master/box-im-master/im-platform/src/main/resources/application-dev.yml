@@ -1,0 +1,29 @@
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://112.213.123.109:3306/imchat?useSSL=false&useUnicode=true&characterEncoding=utf-8&allowPublicKeyRetrieval=true
+    username: imchat
+    password: T56Nhwe3zNkddBBN
+  data:
+    redis:
+      host: 112.213.123.109
+      port: 6379
+      password: 8Wn6bFhv54DyWVx4y74c
+
+minio:
+  endpoint: http://127.0.0.1:9001 #内网地址
+  domain: https://imchat.kuaiyi.info/file  #外网访问地址
+  accessKey: minio
+  secretKey: 5GN5ntcEKjAy4JFT
+  bucketName: box-im
+  imagePath: image
+  filePath: file
+  videoPath: video
+  expireIn: 180 # 文件过期时间,单位:天
+
+webrtc:
+  max-channel: 9 # 多人通话最大通道数量，最大不能超过16,建议值:4,9,16
+  iceServers:
+    - urls: stun:stun.l.google.com:19302
+
+
