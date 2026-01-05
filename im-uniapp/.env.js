@@ -1,6 +1,6 @@
 //设置环境(打包前修改此变量)
 const ENV = "DEV";
-const UNI_APP = {}
+const UNI_APP = {};
 // 表情包路径
 UNI_APP.EMO_URL = "/static/emoji/";
 // #ifdef MP-WEIXIN
@@ -8,16 +8,21 @@ UNI_APP.EMO_URL = "/static/emoji/";
 // UNI_APP.EMO_URL = "https://www.boxim.online/emoji/";
 // #endif
 
-if(ENV=="DEV"){
-	UNI_APP.BASE_URL = "http://127.0.0.1:8888";
-	UNI_APP.WS_URL = "ws://127.0.0.1:8878/im";
-	// H5 走本地代理解决跨域问题
-	// #ifdef H5
-	UNI_APP.BASE_URL = "/api";
-	// #endif
+if (ENV == "DEV") {
+  // #   UNI_APP.BASE_URL = "http://127.0.0.1:8888";
+  // #   UNI_APP.WS_URL = "ws://127.0.0.1:8878/im";
+  // H5 走本地代理解决跨域问题
+  // #ifdef H5
+  UNI_APP.WS_URL = "wss://imchat.kuaiyi.info/ws";
+  UNI_APP.BASE_URL = "/api";
+  // #endif
 }
-if(ENV=="PROD"){
-	UNI_APP.BASE_URL = "https://www.boxim.online/api";
-	UNI_APP.WS_URL = "wss://www.boxim.online/im";
+if (ENV == "PROD") {
+  // # UNI_APP.BASE_URL = "https://www.boxim.online/api";
+  // # UNI_APP.WS_URL = "wss://www.boxim.online/im";
+  // #UNI_APP.BASE_URL = "http://imchat.kuaiyi.info/api";
+  // #UNI_ APP.WS_URL = "ws://imchat.kuaiyi.info";
 }
-export default UNI_APP
+// # UNI_APP.BASE_URL = "http://imchat.kuaiyi.info/api";
+// # UNI_APP.WS_URL = "ws://imchat.kuaiyi.info";
+export default UNI_APP;
